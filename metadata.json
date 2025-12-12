@@ -1,0 +1,5 @@
+{
+  "name": "Travel Fitness Buddy",
+  "description": "An AI-powered travel companion that analyzes hotel gyms to generate custom workout plans and suggests healthy dining options.",
+  "requestFramePermissions": []
+}
